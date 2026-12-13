@@ -176,4 +176,4 @@ pytest tests/ -v
 - `historical_load.py` separately requires Snowflake account, user, and password environment variables if run directly. It currently does not use the Airflow connection.
 - Airflow and its required provider packages are not declared in `pyproject.toml`; the Compose image must provide them.
 - The generator produces year-subfolder CSVs, while both the daily DAG and historical loader look in a flat input directory.
-- The historical loader's `DATASET_LAST_DATE` constant is blank, so its warning logic does not provide a verified maximum date. The generator itself ends on 2026-11-30.
+- The historical loader's `DATASET_LAST_DATE` constant is blank, put your own last load date.
